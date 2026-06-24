@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Website - Adventure Awaits</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">
+                <i class="bi bi-airplane-fill"></i>
+                Sri Lanka Tours
+            </a>
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#packages">Packages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div id="heroCarousel"
+             class="carousel slide carousel-fade hero-slider"
+             data-bs-ride="carousel"
+             data-bs-interval="5000">
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="images/sigiriya.jpg" alt="Sigiriya">
+                    <div class="hero-overlay"></div>
+
+                    <div class="carousel-caption">
+                        <h1>Discover the Beauty of Sri Lanka</h1>
+                        <p>
+                            Explore ancient kingdoms, golden beaches,
+                            wildlife safaris and breathtaking landscapes.
+                        </p>
+
+                        <a href="#destinations" class="hero-btn">
+                            Explore Destinations
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="images/ella.jpg" alt="Ella">
+
+                    <div class="hero-overlay"></div>
+
+                    <div class="carousel-caption">
+                        <h1>Adventure Awaits</h1>
+                        <p>
+                            Discover misty mountains, tea plantations
+                            and unforgettable train journeys.
+                        </p>
+
+                        <a href="#packages" class="hero-btn">
+                            View Packages
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src="images/yala.jpg" alt="Yala">
+
+                    <div class="hero-overlay"></div>
+
+                    <div class="carousel-caption">
+                        <h1>Wildlife & Nature</h1>
+                        <p>
+                            Experience thrilling safaris and encounter
+                            Sri Lanka's incredible wildlife.
+                        </p>
+
+                        <a href="#contact" class="hero-btn">
+                            Book Your Tour
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section py-3">
+        <div class="container-lg">
+            <h2 class="text-center mb-5" style="color: var(--primary-color); font-weight: 700; font-size: 2.5rem;">About Us</h2>
+            
+            <div class="row align-items-center gap-4">
+                <div class="col-lg-5">
+                    <div class="about-image">
+                        <img src="images/about-us.jpg" alt="Esala Perahera">
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h3 style="color: var(--primary-color); font-weight: 700; margin-bottom: 20px;">Discover Amazing Adventures</h3>
+                        <h3>Experience the Majesty of the Kandy Esala Perahera</h3>
+
+                        <p>
+                            We specialize in providing unforgettable travel experiences centered around Sri Lanka's most spectacular cultural festival, the Kandy Esala Perahera. This world-famous event showcases the island's rich heritage through magnificent elephant processions, traditional dancers, drummers, and vibrant cultural performances.
+                        </p>
+                        <p>
+                            Our experienced travel team carefully designs each itinerary to
+                            showcase the island's rich culture, breathtaking landscapes,
+                            wildlife adventures, and authentic local experiences.
+                        </p>
+
+                        <p>
+                            Whether you're seeking relaxation, adventure, or cultural discovery,
+                            we are dedicated to making your Sri Lankan holiday truly memorable.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages Section -->
+    <section id="packages" class="packages-section">
+        <div class="container-lg py-2">
+            <h2>Explore Sri Lanka Tour Packages</h2>
+
+            <div class="owl-carousel owl-theme" id="packageCarousel">
+
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="images/sigiriya%20Rock%20Fortress.jpg" alt="Sigiriya Rock Fortress">
+                    </div>
+                    <div class="package-body">
+                        <h5>Cultural Triangle Tour</h5>
+                        <p>
+                            Discover Sigiriya, Dambulla Cave Temple, and ancient Anuradhapura ruins in this rich cultural heritage journey.
+                        </p>
+                        <div class="price">$899</div>
+                        <a href="#" class="btn-explore">Explore Package</a>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="images/mirissa.jpg" alt="Mirissa Beach">
+                    </div>
+                    <div class="package-body">
+                        <h5>Southern Beach Escape</h5>
+                        <p>
+                            Relax in Mirissa, Unawatuna, Bentota and Weligama with golden beaches, whale watching, and ocean sunsets.
+                        </p>
+                        <div class="price">$799</div>
+                        <a href="#" class="btn-explore">Explore Package</a>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="images/Ella_Mountains.jpg" alt="Ella Mountains">
+                    </div>
+                    <div class="package-body">
+                        <h5>Hill Country Adventure</h5>
+                        <p>
+                            Travel through Ella, Nuwara Eliya, Horton Plains and tea plantations with scenic train rides and waterfalls.
+                        </p>
+                        <div class="price">$1,099</div>
+                        <a href="#" class="btn-explore">Explore Package</a>
+                    </div>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="images/yala.jpg" alt="Yala Safari">
+                    </div>
+                    <div class="package-body">
+                        <h5>Wildlife Safari Experience</h5>
+                        <p>
+                            Explore Yala National Park and Wilpattu for leopards, elephants, sloth bears and exotic wildlife adventures.
+                        </p>
+                        <div class="price">$1,299</div>
+                        <a href="#" class="btn-explore">Explore Package</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Destinations Section -->
+    <section id="destinations" class="destinations-section">
+        <div class="container-lg">
+            <h2 class="text-center mb-5" style="color: var(--primary-color); font-weight: 700; font-size: 2.5rem;">Popular Destinations</h2>
+            
+            <div class="row g-4">
+                <!-- Destination 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="images/sigiriya.jpg" alt="Sigiriya">
+                        </div>
+                        <div class="destination-body">
+                            <h5>Sigiriya</h5>
+                            <p>Explore the ancient Lion Rock Fortress, a UNESCO World Heritage Site featuring stunning frescoes and breathtaking views.</p>
+                            <a href="#"
+                               class="btn-explore-dest"
+                               data-bs-toggle="modal"
+                               data-bs-target="#sigiriyaModal">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="images/ella.jpg" alt="Ella">
+                        </div>
+                        <div class="destination-body">
+                            <h5>Ella</h5>
+                            <p>Enjoy scenic mountain landscapes, tea plantations, waterfalls, and the famous Nine Arches Bridge.</p>
+                            <a href="#"
+                               class="btn-explore-dest"
+                               data-bs-toggle="modal"
+                               data-bs-target="#ellaModal">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="images/mirissa.jpg" alt="Mirissa">
+                        </div>
+                        <div class="destination-body">
+                            <h5>Mirissa</h5>
+                            <p>Relax on golden beaches, enjoy whale watching tours, and experience vibrant coastal nightlife.</p>
+                            <a href="#"
+                               class="btn-explore-dest"
+                               data-bs-toggle="modal"
+                               data-bs-target="#mirissaModal">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="images/nuwaraeliya.jpg" alt="Nuwara Eliya">
+                        </div>
+                        <div class="destination-body">
+                            <h5>Nuwara Eliya</h5>
+                            <p>Discover Sri Lanka's Little England with cool weather, beautiful gardens, and rolling tea estates.</p>
+                            <a href="#"
+                               class="btn-explore-dest"
+                               data-bs-toggle="modal"
+                               data-bs-target="#nuwaraModal">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="images/yala.jpg" alt="Yala National Park">
+                        </div>
+                        <div class="destination-body">
+                            <h5>Yala National Park</h5>
+                            <p>Embark on an exciting safari adventure and witness leopards, elephants, and diverse wildlife.</p>
+                            <a href="#"
+                               class="btn-explore-dest"
+                               data-bs-toggle="modal"
+                               data-bs-target="#yalaModal">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="images/galle.jpg" alt="Galle Fort">
+                        </div>
+                        <div class="destination-body">
+                            <h5>Galle Fort</h5>
+                            <p>Walk through colonial streets, historic architecture, boutique shops, and oceanfront views.</p>
+                            <a href="#"
+                               class="btn-explore-dest"
+                               data-bs-toggle="modal"
+                               data-bs-target="#galleModal">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- About -->
+                <div class="col-lg-4 col-md-6">
+                    <h5>About Sri Lanka Tours</h5>
+                    <p> Discover the beauty, culture, and adventure of Sri Lanka. We provide unforgettable travel experiences, from the majestic Kandy Esala Perahera to pristine beaches, misty mountains, and wildlife safaris. </p>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#footer">Contact</a></li>
+                    </ul> </div>
+                <!-- Contact -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Contact Us</h5>
+                    <p> <i class="bi bi-geo-alt-fill"></i> Jaela, Sri Lanka </p>
+                    <p> <i class="bi bi-telephone-fill"></i> +94 77 123 4567 </p>
+                    <p> <i class="bi bi-envelope-fill"></i> info@srilankatours.com </p>
+                </div>
+
+                <!-- Social -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Follow Us</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                        <a href="#"><i class="bi bi-tiktok"></i></a>
+                    </div> </div> </div> <hr>
+            <div class="footer-bottom">
+                <p> © 2026 Sri Lanka Tours. All Rights Reserved. </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sigiriya Modal -->
+    <div class="modal fade" id="sigiriyaModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Sigiriya Rock Fortress</h5>
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="images/sigiriya.jpg"
+                         class="img-fluid rounded mb-3"
+                         alt="Sigiriya">
+
+                    <p>
+                        Sigiriya, also known as the Lion Rock Fortress,
+                        is one of Sri Lanka's most iconic UNESCO World Heritage Sites.
+                        Built by King Kashyapa in the 5th century, it features
+                        ancient frescoes, landscaped gardens, and breathtaking
+                        views from the summit.
+                    </p>
+
+                    <p>
+                        Visitors can explore the Mirror Wall, Lion's Paw,
+                        water gardens, and stunning panoramic views of the
+                        surrounding countryside.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button"
+                            class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="ellaModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Ella</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <img src="images/ella.jpg" class="img-fluid rounded mb-3" alt="Ella">
+
+                    <p>
+                        Nestled in Sri Lanka's hill country, Ella is famous for its lush tea plantations,
+                        cool climate, and stunning mountain scenery.
+                    </p>
+
+                    <p>
+                        Explore the Nine Arches Bridge, Little Adam's Peak, Ravana Falls,
+                        and enjoy one of the world's most scenic train journeys.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="mirissaModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Mirissa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <img src="images/mirissa.jpg" class="img-fluid rounded mb-3" alt="Mirissa">
+
+                    <p>
+                        Mirissa is one of Sri Lanka's most beautiful beach destinations,
+                        known for its golden sands, turquoise waters, and relaxed atmosphere.
+                    </p>
+
+                    <p>
+                        Enjoy whale watching excursions, snorkeling, surfing,
+                        beachfront dining, and unforgettable sunsets over the Indian Ocean.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="nuwaraModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Nuwara Eliya</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <img src="images/nuwaraeliya.jpg" class="img-fluid rounded mb-3" alt="Nuwara Eliya">
+
+                    <p>
+                        Often called "Little England," Nuwara Eliya is renowned for its cool climate,
+                        colonial architecture, and endless tea plantations.
+                    </p>
+
+                    <p>
+                        Visit Gregory Lake, Victoria Park, Hakgala Botanical Gardens,
+                        and experience the charm of Sri Lanka's tea country.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="yalaModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Yala National Park</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <img src="images/yala.jpg" class="img-fluid rounded mb-3" alt="Yala">
+
+                    <p>
+                        Yala National Park is Sri Lanka's most famous wildlife sanctuary,
+                        home to one of the highest leopard densities in the world.
+                    </p>
+
+                    <p>
+                        Embark on exciting safari adventures and encounter elephants,
+                        crocodiles, sloth bears, exotic birds, and diverse ecosystems.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="galleModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Galle Fort</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    <img src="images/galle.jpg" class="img-fluid rounded mb-3" alt="Galle Fort">
+
+                    <p>
+                        Galle Fort is a UNESCO World Heritage Site that beautifully combines
+                        European colonial architecture with South Asian traditions.
+                    </p>
+
+                    <p>
+                        Walk through charming cobblestone streets, explore historic landmarks,
+                        boutique shops, museums, and enjoy stunning ocean views from the fort walls.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery (required for Owl Carousel) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    
+    <!-- Owl Carousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+    <script src="script/main.js"></script>
+</body>
+</html>
